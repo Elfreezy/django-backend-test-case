@@ -22,10 +22,10 @@ docker-compose up -d
 
 ### Положение
 При первом запуске:
-- Инициализируется БД PostgreSQL;
-- Применяются миграции (python manage.py migrate);
-- Заполняются тестовые данные (sql_insert_test_data.py);
-- Запускается ASGI‑сервер через uvicorn.
+- Инициализируется БД `PostgreSQL`;
+- Применяются миграции `python manage.py migrate`;
+- Заполняются тестовые данные `sql_insert_test_data.py`;
+- Запускается ASGI‑сервер через `uvicorn`.
 
 После запуска API доступно по адресу `http://127.0.0.1:8000/api/v1/foods/`
 
